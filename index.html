@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mensagem para Mãe</title>
+
+<style>
+
+body{
+    margin:0;
+    background:black;
+    overflow:hidden;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    height:100vh;
+}
+
+.container{
+    position:relative;
+}
+
+.texto{
+
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%, -50%);
+
+    color:#ff4d6d;
+
+    font-size:28px;
+
+    font-family:Arial, sans-serif;
+
+    font-weight:bold;
+
+    white-space:nowrap;
+
+    text-shadow:0 0 5px #ff4d6d,
+                0 0 10px #ff4d6d,;
+
+    animation:pulsar 1.5s infinite;
+}
+
+/* cria várias cópias atrás */
+
+.texto:nth-child(1){ opacity:1;   transform:translate(-50%, -50%) scale(1); }
+
+.texto:nth-child(2){ opacity:0.9; transform:translate(-48%, -48%) scale(1.02); }
+
+.texto:nth-child(3){ opacity:0.8; transform:translate(-46%, -46%) scale(1.04); }
+
+.texto:nth-child(4){ opacity:0.7; transform:translate(-44%, -44%) scale(1.06); }
+
+.texto:nth-child(5){ opacity:0.6; transform:translate(-42%, -42%) scale(1.08); }
+
+.texto:nth-child(6){ opacity:0.5; transform:translate(-40%, -40%) scale(1.10); }
+
+.texto:nth-child(7){ opacity:0.4; transform:translate(-38%, -38%) scale(1.12); }
+
+.texto:nth-child(8){ opacity:0.3; transform:translate(-36%, -36%) scale(1.14); }
+
+.texto:nth-child(9){ opacity:0.2; transform:translate(-34%, -34%) scale(1.16); }
+
+.texto:nth-child(10){ opacity:0.1; transform:translate(-32%, -32%) scale(1.18); }
+
+@keyframes pulsar{
+
+    0%{
+        transform:translate(-50%, -50%) scale(1);
+    }
+
+    50%{
+        transform:translate(-50%, -50%) scale(1.1);
+    }
+
+    100%{
+        transform:translate(-50%, -50%) scale(1);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="texto">olha o que consigo fazer mãe, te amo muito ❤️</div>
+<div class="texto">olha o que consigo fazer mãe, te amo muito ❤️</div>
+<div class="texto">olha o que consigo fazer mãe, te amo muito ❤️</div>
+<div class="texto">olha o que consigo fazer mãe, te amo muito ❤️</div>
+<div class="texto">olha o que consigo fazer mãe, te amo muito ❤️</div>
+<div class="texto">olha o que consigo fazer mãe, te amo muito ❤️</div>
+<div class="texto">olha o que consigo fazer mãe, te amo muito ❤️</div>
+<div class="texto">olha o que consigo fazer mãe, te amo muito ❤️</div>
+<div class="texto">olha o que consigo fazer mãe, te amo muito ❤️</div>
+<div class="texto">olha o que consigo fazer mãe, te amo muito ❤️</div>
+
+</div>
+
+</body>
+</html>
